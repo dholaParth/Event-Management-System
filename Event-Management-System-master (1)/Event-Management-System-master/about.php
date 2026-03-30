@@ -42,7 +42,7 @@
 	<!-- about-slid -->
 	<div class="about-slid agileits-w3layouts"> 
 		<div class="container">
-			<div class="about-slid-info"> 
+			<div class="about-slid-info">
 				<h2>We Make Your Dream Occasion Happen</h2>
 				<p>Classic Events is the 'one-stop' solution for all occasions and Events and it's main objective is to control or manage the activities and duties. We always keep in mind that what our client needs to have on their dream Event. Our Company involves studying the brand, identifying the target audience, guestes and planning the logistic.</p>
 			</div>
